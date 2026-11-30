@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KM Academy Team Flashcards</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background: #0E1832;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .card-scene {
+    width: 200px;
+    height: 358px;
+    perspective: 1200px;
+    cursor: pointer;
+  }
+  .card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+  }
+  .card-scene.flipped .card {
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+  }
+  .face {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.45);
+  }
+  .front {
+    border: 2px solid var(--cape);
+  }
+  .front img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .back {
+    background: linear-gradient(160deg, #11213f 0%, #0E1832 100%);
+    border: 2px solid var(--cape);
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 18px;
+  }
+  .back-inner {
+    text-align: center;
+    width: 100%;
+  }
+  .back-name {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2EE6A6;
+    letter-spacing: 0.2px;
+    margin-bottom: 6px;
+  }
+  .back-since {
+    font-size: 12px;
+    font-weight: 600;
+    color: #9FB0CC;
+    margin-bottom: 14px;
+  }
+  .power-divider {
+    width: 40px;
+    height: 2px;
+    background: var(--cape);
+    margin: 0 auto 14px auto;
+    border-radius: 2px;
+  }
+  .power-line {
+    font-size: 13px;
+    font-weight: 600;
+    color: #EAF0FB;
+    margin: 8px 0;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+      <div class="card-scene" onclick="this.classList.toggle('flipped')">
+        <div class="card" style="--cape:#2EE6A6">
+          <div class="face front">
+            <img src="elif_tiny.svg" alt="Elif Cevik">
+          </div>
+          <div class="face back">
+            <div class="back-inner">
+              <div class="back-name">Elif Cevik</div>
+              <div class="back-since">KM Champion since Jun 2026</div>
+              <div class="power-divider"></div>
+              <p class="power-line">Calm Under Pressure</p><p class="power-line">Great Listener</p><p class="power-line">Effortless Multitasker</p><p class="power-line">Quietly Brilliant</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card-scene" onclick="this.classList.toggle('flipped')">
+        <div class="card" style="--cape:#FFC857">
+          <div class="face front">
+            <img src="birte_tiny.svg" alt="Birte Fichter">
+          </div>
+          <div class="face back">
+            <div class="back-inner">
+              <div class="back-name">Birte Fichter</div>
+              <div class="back-since">KM Champion since Jun 2026</div>
+              <div class="power-divider"></div>
+              <p class="power-line">Warm Energy</p><p class="power-line">Natural Connector</p><p class="power-line">Early Riser</p><p class="power-line">Infectious Curiosity</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card-scene" onclick="this.classList.toggle('flipped')">
+        <div class="card" style="--cape:#FF6B6B">
+          <div class="face front">
+            <img src="carlos_tiny.svg" alt="Carlos Zayas">
+          </div>
+          <div class="face back">
+            <div class="back-inner">
+              <div class="back-name">Carlos Zayas</div>
+              <div class="back-since">KM Champion since Jun 2026</div>
+              <div class="power-divider"></div>
+              <p class="power-line">Problem Solver</p><p class="power-line">Tech Tinkerer</p><p class="power-line">Calm Confidence</p><p class="power-line">Big-Picture Thinker</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card-scene" onclick="this.classList.toggle('flipped')">
+        <div class="card" style="--cape:#8E7CFF">
+          <div class="face front">
+            <img src="mari_tiny.svg" alt="Mari Ruiz">
+          </div>
+          <div class="face back">
+            <div class="back-inner">
+              <div class="back-name">Mari Ruiz</div>
+              <div class="back-since">KM Champion since Jun 2026</div>
+              <div class="power-divider"></div>
+              <p class="power-line">Community Builder</p><p class="power-line">Social Spark</p><p class="power-line">Storyteller</p><p class="power-line">Thoughtful Planner</p>
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</body>
+</html>
